@@ -1,0 +1,2206 @@
+numid=5,iface=CARD,name='ADAT Validity'
+  ; type=BOOLEAN,access=r-------,values=1
+  : values=off
+numid=3,iface=CARD,name='Internal Validity'
+  ; type=BOOLEAN,access=r-------,values=1
+  : values=on
+numid=4,iface=CARD,name='S/PDIF Validity'
+  ; type=BOOLEAN,access=r-------,values=1
+  : values=off
+numid=10,iface=MIXER,name='Master 1 (Monitor) Playback Switch'
+  ; type=BOOLEAN,access=rw------,values=2
+  : values=off,off
+numid=11,iface=MIXER,name='Master 1 (Monitor) Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=2,min=0,max=134,step=1
+  : values=128,128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=12,iface=MIXER,name='Master 1L (Monitor) Source Playback Enum'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=13,iface=MIXER,name='Master 1R (Monitor) Source Playback Enum'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=14,iface=MIXER,name='Master 2 (Headphone 1) Playback Switch'
+  ; type=BOOLEAN,access=rw------,values=2
+  : values=off,off
+numid=15,iface=MIXER,name='Master 2 (Headphone 1) Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=2,min=0,max=134,step=1
+  : values=128,128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=16,iface=MIXER,name='Master 2L (Headphone 1) Source Playback Enu'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=17,iface=MIXER,name='Master 2R (Headphone 1) Source Playback Enu'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=18,iface=MIXER,name='Master 3 (Headphone 2) Playback Switch'
+  ; type=BOOLEAN,access=rw------,values=2
+  : values=off,off
+numid=19,iface=MIXER,name='Master 3 (Headphone 2) Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=2,min=0,max=134,step=1
+  : values=128,128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=20,iface=MIXER,name='Master 3L (Headphone 2) Source Playback Enu'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=21,iface=MIXER,name='Master 3R (Headphone 2) Source Playback Enu'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=22,iface=MIXER,name='Master 4 (SPDIF) Playback Switch'
+  ; type=BOOLEAN,access=rw------,values=2
+  : values=off,off
+numid=23,iface=MIXER,name='Master 4 (SPDIF) Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=2,min=0,max=134,step=1
+  : values=128,128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=24,iface=MIXER,name='Master 4L (SPDIF) Source Playback Enum'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=25,iface=MIXER,name='Master 4R (SPDIF) Source Playback Enum'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=8,iface=MIXER,name='Master Playback Switch'
+  ; type=BOOLEAN,access=rw------,values=1
+  : values=on
+numid=9,iface=MIXER,name='Master Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=0
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=2,iface=MIXER,name='Extension Unit Switch'
+  ; type=BOOLEAN,access=rw------,values=1
+  : values=off
+numid=7,iface=MIXER,name='Extension Unit Switch',index=1
+  ; type=BOOLEAN,access=rw------,values=1
+  : values=off
+numid=26,iface=MIXER,name='Input 1 Impedance Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Line'
+  ; Item #1 'Hi-Z'
+  : values=0
+numid=27,iface=MIXER,name='Input 1 Pad Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 '0dB'
+  ; Item #1 '-10dB'
+  : values=0
+numid=28,iface=MIXER,name='Input 2 Impedance Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 'Line'
+  ; Item #1 'Hi-Z'
+  : values=0
+numid=29,iface=MIXER,name='Input 2 Pad Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 '0dB'
+  ; Item #1 '-10dB'
+  : values=0
+numid=30,iface=MIXER,name='Input 3 Pad Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 '0dB'
+  ; Item #1 '-10dB'
+  : values=0
+numid=31,iface=MIXER,name='Input 4 Pad Switch'
+  ; type=ENUMERATED,access=rw------,values=1,items=2
+  ; Item #0 '0dB'
+  ; Item #1 '-10dB'
+  : values=0
+numid=194,iface=MIXER,name='Input Source 01 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=195,iface=MIXER,name='Input Source 02 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=196,iface=MIXER,name='Input Source 03 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=197,iface=MIXER,name='Input Source 04 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=198,iface=MIXER,name='Input Source 05 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=199,iface=MIXER,name='Input Source 06 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=200,iface=MIXER,name='Input Source 07 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=201,iface=MIXER,name='Input Source 08 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=202,iface=MIXER,name='Input Source 09 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=203,iface=MIXER,name='Input Source 10 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=204,iface=MIXER,name='Input Source 11 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=205,iface=MIXER,name='Input Source 12 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=206,iface=MIXER,name='Input Source 13 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=207,iface=MIXER,name='Input Source 14 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=208,iface=MIXER,name='Input Source 15 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=209,iface=MIXER,name='Input Source 16 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=210,iface=MIXER,name='Input Source 17 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=211,iface=MIXER,name='Input Source 18 Capture Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=35
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  ; Item #27 'Mix A'
+  ; Item #28 'Mix B'
+  ; Item #29 'Mix C'
+  ; Item #30 'Mix D'
+  ; Item #31 'Mix E'
+  ; Item #32 'Mix F'
+  ; Item #33 'Mix G'
+  ; Item #34 'Mix H'
+  : values=1
+numid=32,iface=MIXER,name='Matrix 01 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=1
+numid=33,iface=MIXER,name='Matrix 01 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=34,iface=MIXER,name='Matrix 01 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=35,iface=MIXER,name='Matrix 01 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=36,iface=MIXER,name='Matrix 01 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=37,iface=MIXER,name='Matrix 01 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=38,iface=MIXER,name='Matrix 01 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=39,iface=MIXER,name='Matrix 01 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=40,iface=MIXER,name='Matrix 01 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=41,iface=MIXER,name='Matrix 02 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=2
+numid=42,iface=MIXER,name='Matrix 02 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=43,iface=MIXER,name='Matrix 02 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=44,iface=MIXER,name='Matrix 02 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=45,iface=MIXER,name='Matrix 02 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=46,iface=MIXER,name='Matrix 02 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=47,iface=MIXER,name='Matrix 02 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=48,iface=MIXER,name='Matrix 02 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=49,iface=MIXER,name='Matrix 02 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=50,iface=MIXER,name='Matrix 03 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=3
+numid=51,iface=MIXER,name='Matrix 03 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=52,iface=MIXER,name='Matrix 03 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=53,iface=MIXER,name='Matrix 03 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=54,iface=MIXER,name='Matrix 03 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=55,iface=MIXER,name='Matrix 03 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=56,iface=MIXER,name='Matrix 03 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=57,iface=MIXER,name='Matrix 03 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=58,iface=MIXER,name='Matrix 03 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=59,iface=MIXER,name='Matrix 04 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=4
+numid=60,iface=MIXER,name='Matrix 04 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=61,iface=MIXER,name='Matrix 04 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=62,iface=MIXER,name='Matrix 04 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=63,iface=MIXER,name='Matrix 04 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=64,iface=MIXER,name='Matrix 04 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=65,iface=MIXER,name='Matrix 04 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=66,iface=MIXER,name='Matrix 04 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=67,iface=MIXER,name='Matrix 04 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=68,iface=MIXER,name='Matrix 05 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=5
+numid=69,iface=MIXER,name='Matrix 05 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=70,iface=MIXER,name='Matrix 05 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=71,iface=MIXER,name='Matrix 05 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=72,iface=MIXER,name='Matrix 05 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=73,iface=MIXER,name='Matrix 05 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=74,iface=MIXER,name='Matrix 05 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=75,iface=MIXER,name='Matrix 05 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=76,iface=MIXER,name='Matrix 05 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=77,iface=MIXER,name='Matrix 06 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=6
+numid=78,iface=MIXER,name='Matrix 06 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=79,iface=MIXER,name='Matrix 06 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=80,iface=MIXER,name='Matrix 06 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=81,iface=MIXER,name='Matrix 06 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=82,iface=MIXER,name='Matrix 06 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=83,iface=MIXER,name='Matrix 06 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=84,iface=MIXER,name='Matrix 06 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=85,iface=MIXER,name='Matrix 06 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=86,iface=MIXER,name='Matrix 07 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=7
+numid=87,iface=MIXER,name='Matrix 07 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=88,iface=MIXER,name='Matrix 07 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=89,iface=MIXER,name='Matrix 07 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=90,iface=MIXER,name='Matrix 07 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=91,iface=MIXER,name='Matrix 07 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=92,iface=MIXER,name='Matrix 07 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=93,iface=MIXER,name='Matrix 07 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=94,iface=MIXER,name='Matrix 07 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=95,iface=MIXER,name='Matrix 08 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=8
+numid=96,iface=MIXER,name='Matrix 08 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=97,iface=MIXER,name='Matrix 08 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=98,iface=MIXER,name='Matrix 08 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=99,iface=MIXER,name='Matrix 08 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=100,iface=MIXER,name='Matrix 08 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=101,iface=MIXER,name='Matrix 08 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=102,iface=MIXER,name='Matrix 08 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=103,iface=MIXER,name='Matrix 08 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=104,iface=MIXER,name='Matrix 09 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=9
+numid=105,iface=MIXER,name='Matrix 09 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=106,iface=MIXER,name='Matrix 09 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=107,iface=MIXER,name='Matrix 09 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=108,iface=MIXER,name='Matrix 09 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=109,iface=MIXER,name='Matrix 09 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=110,iface=MIXER,name='Matrix 09 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=111,iface=MIXER,name='Matrix 09 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=112,iface=MIXER,name='Matrix 09 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=113,iface=MIXER,name='Matrix 10 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=10
+numid=114,iface=MIXER,name='Matrix 10 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=115,iface=MIXER,name='Matrix 10 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=116,iface=MIXER,name='Matrix 10 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=117,iface=MIXER,name='Matrix 10 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=118,iface=MIXER,name='Matrix 10 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=119,iface=MIXER,name='Matrix 10 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=120,iface=MIXER,name='Matrix 10 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=121,iface=MIXER,name='Matrix 10 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=122,iface=MIXER,name='Matrix 11 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=11
+numid=123,iface=MIXER,name='Matrix 11 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=124,iface=MIXER,name='Matrix 11 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=125,iface=MIXER,name='Matrix 11 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=126,iface=MIXER,name='Matrix 11 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=127,iface=MIXER,name='Matrix 11 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=128,iface=MIXER,name='Matrix 11 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=129,iface=MIXER,name='Matrix 11 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=130,iface=MIXER,name='Matrix 11 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=131,iface=MIXER,name='Matrix 12 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=12
+numid=132,iface=MIXER,name='Matrix 12 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=133,iface=MIXER,name='Matrix 12 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=134,iface=MIXER,name='Matrix 12 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=135,iface=MIXER,name='Matrix 12 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=136,iface=MIXER,name='Matrix 12 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=137,iface=MIXER,name='Matrix 12 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=138,iface=MIXER,name='Matrix 12 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=139,iface=MIXER,name='Matrix 12 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=140,iface=MIXER,name='Matrix 13 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=13
+numid=141,iface=MIXER,name='Matrix 13 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=142,iface=MIXER,name='Matrix 13 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=143,iface=MIXER,name='Matrix 13 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=144,iface=MIXER,name='Matrix 13 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=145,iface=MIXER,name='Matrix 13 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=146,iface=MIXER,name='Matrix 13 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=147,iface=MIXER,name='Matrix 13 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=148,iface=MIXER,name='Matrix 13 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=149,iface=MIXER,name='Matrix 14 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=14
+numid=150,iface=MIXER,name='Matrix 14 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=151,iface=MIXER,name='Matrix 14 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=152,iface=MIXER,name='Matrix 14 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=153,iface=MIXER,name='Matrix 14 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=154,iface=MIXER,name='Matrix 14 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=155,iface=MIXER,name='Matrix 14 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=156,iface=MIXER,name='Matrix 14 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=157,iface=MIXER,name='Matrix 14 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=158,iface=MIXER,name='Matrix 15 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=15
+numid=159,iface=MIXER,name='Matrix 15 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=160,iface=MIXER,name='Matrix 15 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=161,iface=MIXER,name='Matrix 15 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=162,iface=MIXER,name='Matrix 15 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=163,iface=MIXER,name='Matrix 15 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=164,iface=MIXER,name='Matrix 15 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=165,iface=MIXER,name='Matrix 15 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=166,iface=MIXER,name='Matrix 15 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=167,iface=MIXER,name='Matrix 16 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=16
+numid=168,iface=MIXER,name='Matrix 16 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=169,iface=MIXER,name='Matrix 16 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=170,iface=MIXER,name='Matrix 16 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=171,iface=MIXER,name='Matrix 16 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=172,iface=MIXER,name='Matrix 16 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=173,iface=MIXER,name='Matrix 16 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=174,iface=MIXER,name='Matrix 16 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=175,iface=MIXER,name='Matrix 16 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=176,iface=MIXER,name='Matrix 17 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=17
+numid=177,iface=MIXER,name='Matrix 17 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=178,iface=MIXER,name='Matrix 17 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=179,iface=MIXER,name='Matrix 17 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=180,iface=MIXER,name='Matrix 17 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=181,iface=MIXER,name='Matrix 17 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=182,iface=MIXER,name='Matrix 17 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=183,iface=MIXER,name='Matrix 17 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=184,iface=MIXER,name='Matrix 17 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=185,iface=MIXER,name='Matrix 18 Input Playback Route'
+  ; type=ENUMERATED,access=rw------,values=1,items=27
+  ; Item #0 'Off'
+  ; Item #1 'PCM 1'
+  ; Item #2 'PCM 2'
+  ; Item #3 'PCM 3'
+  ; Item #4 'PCM 4'
+  ; Item #5 'PCM 5'
+  ; Item #6 'PCM 6'
+  ; Item #7 'PCM 7'
+  ; Item #8 'PCM 8'
+  ; Item #9 'Analog 1'
+  ; Item #10 'Analog 2'
+  ; Item #11 'Analog 3'
+  ; Item #12 'Analog 4'
+  ; Item #13 'Analog 5'
+  ; Item #14 'Analog 6'
+  ; Item #15 'Analog 7'
+  ; Item #16 'Analog 8'
+  ; Item #17 'SPDIF 1'
+  ; Item #18 'SPDIF 2'
+  ; Item #19 'ADAT 1'
+  ; Item #20 'ADAT 2'
+  ; Item #21 'ADAT 3'
+  ; Item #22 'ADAT 4'
+  ; Item #23 'ADAT 5'
+  ; Item #24 'ADAT 6'
+  ; Item #25 'ADAT 7'
+  ; Item #26 'ADAT 8'
+  : values=18
+numid=186,iface=MIXER,name='Matrix 18 Mix A Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=187,iface=MIXER,name='Matrix 18 Mix B Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=188,iface=MIXER,name='Matrix 18 Mix C Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=189,iface=MIXER,name='Matrix 18 Mix D Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=190,iface=MIXER,name='Matrix 18 Mix E Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=191,iface=MIXER,name='Matrix 18 Mix F Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=192,iface=MIXER,name='Matrix 18 Mix G Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=193,iface=MIXER,name='Matrix 18 Mix H Playback Volume'
+  ; type=INTEGER,access=rw---R--,values=1,min=0,max=134,step=1
+  : values=128
+  | dBscale-min=-128.00dB,step=1.00dB,mute=0
+numid=212,iface=MIXER,name='Sample Clock Source'
+  ; type=ENUMERATED,access=rw------,values=1,items=3
+  ; Item #0 'Internal'
+  ; Item #1 'SPDIF'
+  ; Item #2 'ADAT'
+  : values=0
+numid=213,iface=MIXER,name='Sample Clock Sync Status'
+  ; type=ENUMERATED,access=r--v----,values=1,items=2
+  ; Item #0 'No Lock'
+  ; Item #1 'Locked'
+  : values=1
+numid=6,iface=MIXER,name='Scarlett 18i8 USB-Sync Clock Source'
+  ; type=ENUMERATED,access=rw------,values=1,items=3
+  ; Item #0 'Internal'
+  ; Item #1 'S/PDIF'
+  ; Item #2 'ADAT'
+  : values=0
+numid=1,iface=PCM,name='Playback Channel Map'
+  ; type=INTEGER,access=r--v-R--,values=8,min=0,max=36,step=0
+  : values=0,0,0,0,0,0,0,0
+  | container
+    | chmap-fixed=FL,FR,FC,LFE,RL,RR,FLC,FRC
